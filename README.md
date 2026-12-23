@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Ajaykumar T 👋
 
-<!--
-**ajaykumar-t-2005/ajaykumar-t-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. Computer Science student at **Karpagam Academy of Higher Education, Coimbatore**, currently in my second semester. I completed my B.Sc. in Computer Technology and I am building my programming skills step by step through practice and small projects.
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- Web development fundamentals
+- Improving my programming and problem-solving skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **Web Technologies:** HTML, CSS (Basics)
+- **Programming Languages:** Python, C, PHP (Basics)
+- **Tools:** MS Office (Word, Excel)
+
+## 🎓 Education
+- **M.Sc. Computer Science** (Pursuing – Second Semester)
+  Karpagam Academy of Higher Education, Coimbatore
+- **B.Sc. Computer Technology**
+  Nallamuthu Gounder Mahalingam College, affiliated to Bharathiar University
+
+## 📜 Certifications
+- Spoken Tutorial – HTML Training (80%)
+- Spoken Tutorial – Python Training (75%)
+- Participated in an online quiz on Cyber Hygiene Practices
+
+## 🔍 Looking For
+I am looking for a **full-time internship** where I can learn from real project work, contribute sincerely to the team, and grow into a software professional. I have college permission to join immediately.
+
+📍 Pollachi, Tamil Nadu
